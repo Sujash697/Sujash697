@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://YOUR_PORTFOLIO_URL" target="_blank"><b>🌐 Portfolio</b></a> •
+  <a href="https://sujash-gupta-portfolio.vercel.app" target="_blank"><b>🌐 Portfolio</b></a> •
   <a href="https://www.linkedin.com/in/sujash-gupta-40579b424/" target="_blank">LinkedIn</a> •
   <a href="https://leetcode.com/u/Sujash123/" target="_blank">LeetCode</a> •
   <a href="https://www.codechef.com/users/sujash123" target="_blank">CodeChef</a> •
