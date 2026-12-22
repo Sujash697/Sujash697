@@ -1,16 +1,45 @@
-## Hi there 👋
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sujash+Gupta+%F0%9F%91%8B;Building+with+Agentic+AI+%F0%9F%A4%96;Solving+DSA+in+C%2B%2B+%26+Python+%E2%9A%A1" alt="Typing SVG" />
+  </a>
+</div>
 
-<!--
-**Sujash697/Sujash697** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>CSE Undergrad @ GL Bajaj, Greater Noida</b>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/sujash-gupta-40579b424/" target="_blank">LinkedIn</a> •
+  <a href="https://leetcode.com/u/Sujash123/" target="_blank">LeetCode</a> •
+  <a href="https://www.codechef.com/users/sujash123" target="_blank">CodeChef</a> •
+  <a href="mailto:gsujash2967@gmail.com">Email</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ⚡ About Me
+- 🔭 Building practical **AI & Agentic AI** workflows and web projects
+- 🧠 Practicing **DSA & Competitive Programming** daily in **C++** and **Python**
+- 🏆 **Oracle Certified** Agentic AI Foundations Associate (95%)
+- 🚀 Exploring **Deep Learning, LLM APIs, and System Design**
+
+---
+
+### 🛠️ Tech Stack
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,python,c,pytorch,git,github,vscode" alt="Tech Stack" />
+  </a>
+</p>
+
+---
+
+### 📊 Live Activity
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/Sujash123?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Sujash697&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
