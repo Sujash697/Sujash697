@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://YOUR_PORTFOLIO_URL" target="_blank"><b>🌐 Portfolio</b></a> •
   <a href="https://www.linkedin.com/in/sujash-gupta-40579b424/" target="_blank">LinkedIn</a> •
   <a href="https://leetcode.com/u/Sujash123/" target="_blank">LeetCode</a> •
   <a href="https://www.codechef.com/users/sujash123" target="_blank">CodeChef</a> •
@@ -20,16 +21,20 @@
 ### ⚡ About Me
 - 🔭 Building practical **AI & Agentic AI** workflows and web projects
 - 🧠 Practicing **DSA & Competitive Programming** daily in **C++** and **Python**
-- 🏆 **Oracle Certified** Agentic AI Foundations Associate (95%)
+- 🏆 **Oracle Certified** Agentic AI Foundations Associate
 - 🚀 Exploring **Deep Learning, LLM APIs, and System Design**
 
 ---
 
 ### 🛠️ Tech Stack
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,python,c,pytorch,git,github,vscode" alt="Tech Stack" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" />
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" />
+  <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" title="PyTorch" />
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" />
 </p>
 
 ---
@@ -38,8 +43,4 @@
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/Sujash123?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sujash697&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
